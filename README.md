@@ -7,19 +7,19 @@ The project is built with Java Servlets, JSP, JSTL, JDBC and MySQL, and runs on 
 
 ## Contents
 
-1. Overview
-2. Features
-3. Admin and user roles
-4. Technologies used
-5. Project architecture
-6. Project structure
-7. Pages and URLs
-8. Database
-9. Validation rules
-10. Security
-11. Setup
-12. Login details
-13. Common problems
+1. [Overview](#1-overview)
+2. [Features](#2-features)
+3. [Admin and user roles](#3-admin-and-user-roles)
+4. [Technologies used](#4-technologies-used)
+5. [Project architecture](#5-project-architecture)
+6. [Project structure](#6-project-structure)
+7. [Pages and URLs](#7-pages-and-urls)
+8. [Database](#8-database)
+9. [Validation rules](#9-validation-rules)
+10. [Security](#10-security)
+11. [Setup](#11-setup)
+12. [Login details](#12-login-details)
+13. [Common problems](#13-common-problems)
 
 
 ## 1. Overview
